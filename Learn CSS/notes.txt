@@ -1,0 +1,195 @@
+- inline style have higher priority
+- identifier can start with _ or -
+- background-color
+- background-image: url("path")
+- background-repeat: no-repeat
+- background-attachement: fixed or scroll
+- background-position: 
+        left top
+        100px 100px
+        10% 20%
+- background-size:
+        auto ==> default size
+        cover ==> can stretch or crop the image to cover all the content
+        contain ==> cover and the image is fully visible
+        width height
+=======================================================================================
+- margin ==> accepts negative value
+- top right bottom left
+- border:
+        border-width
+        border-color
+        border-style
+        border-radius
+- outline vs border: 
+        outline is outside the element width
+        outside can't be specified for each direction separately
+
+- span is inline element
+- inline elements:
+        -- accept left and right padding and margin
+        -- don't respect width and height
+- inline block:
+        -- respect padding, margin, width an height
+        -- allow elemeent before and after it
+
+- display: none // hide from the workflow
+- visibility: hidden // hide the eleemnt but leave its place
+
+- min-width, max-width
+- overflow:
+        - visible
+        - hidden
+        - auto
+- width: fit-content
+- text-shadow: H-shadow V-shadow Blur shadow-color
+- box-shadow: H-shadow V-shadow Blur spread(usually 0) shadow-color Inset/Outset
+- direction: ltr/rtl
+- vertical-align: to align the image with the text next to it
+        top/bottom/middle
+- text-transform: 
+        capitalize: first character is capital
+        uppercase: all letters are uppercase
+        lowercase: all letters are small
+- letter-spacing
+- line-height: 1 ==> 100%
+        best practice: 1.6
+- text-overflow:    
+        ellipsis
+
+- border-color: inherit
+- font size units:
+        px
+        em: times ==> 2em = 2 times the font it inherits
+        rem: like em but it takes times the root element size ==> root element is <html>
+        percent: percent of the parent font size
+        vw: view port width ==> all the screen width ==> used in responsive
+                1vw = 1% of the width of the screen
+- cursor: 
+        pointer ==> if clickable element
+        grab ==> move the element
+- float: causes the elements to float outside the parent workflow
+        to avoid that ==> in the parent use overflow: hidden
+                        ==> bad solution because if there is any thing that we need to overflow from the parent that will be prevented
+                      ==> clear: add element with class clear after the floating elements and add property clear: both to it
+- width: calc((100% - 90px)/5)
+- opacity ==> element with its background
+- position: 
+                = with complex layout
+                = static ==> element won't move from its place
+                = relative ==> move based on its position ==> doesn't affect other elements in the page مش بيحركهم معاه
+                = absolute ==> the element leaves the workflow كأنه مش موجود في الصفحة
+                           ===> move based on its parent
+                                ==> parent must be relative
+                = fixed ==> move based on the screen regardless your position
+                        ==> you will preserve your position with scrolling
+                = sticky ==> sticky scroll
+- z-index: doesn't work without position
+- list-style: bullets
+        ==> list-style: none
+- table:
+        border-spacing
+- sudo classes:
+        checked
+        visited
+        focus
+        hover
+        empty ==> no children nor content
+- sudo elements:
+        first-letter
+        first-line
+        after
+        before
+                should have property content:""
+- content: attr(data-text) => data-text is attribute in the HTML element
+- we can add content to the page if an action occured using content: 
+- we can add more than one shadow
+- box-sizing:
+        content-box: width doesn't include padding and border
+        border-box: width include padding and border
+- Transition:
+        transition-duration
+        transation-delay
+        transition-property
+        transition-timing-function => default is ease 
+- only vertical margin collapse
+- nesting doesn't prevent collapsing
+
+- flexible box:
+   for parent:
+        - display: flex | inline-flex
+        - flex-direction: row (default)/row-reverse/column/column-reverse
+        - flex-wrap: default is no-wrap/wrap/arap-reverse
+        - flex-flow: flex-direction + flex-wrap
+        - justify-content: flex-start / flex-end / center/ space-between
+                space-around => Equal space around each item.
+                                The space between items is twice as large as the space at the edges
+                space-evenly => Equal space everywhere: left edge, between items, and right edge.
+        - align-items: dafault value is stretch
+                        keep the space between the items vertically
+        - align-content: 
+   for child:
+        - flex-grow
+        - flex-shrink
+        - order
+        - flex-basis
+        - align-self
+        - 
+- pointer-events: none
+
+- Grid:
+   for parent:
+        -  display: Grid | inline-grid
+        - grid-template-columns: 100px 100px 100px | 25% 50% 25% | auto auto auto | repeat (5,auto) | 1fr 2fr
+                ==> fraction is greedy, auto is shy
+              repeat(auto-fill, 200px) ==> no. of columns is responsive
+              repeat(auto-fill, minmax(200px,1fr))  
+        - grid-template-rows
+        - row-gap
+        - column-gap
+   for child:
+        - grid-area: nav
+        - grid-column:
+                grid-column-start | grid-column-end
+                1 / 5 (1,2,3,4)
+                span 4
+                2 / span 3
+        - grid-area: grid-row-start/ grid-column-start / grid-row-end / grid-column-end
+
+- transform:
+        - scsale:
+                transform: scaleX(2)
+                transform: scaleY(2)
+                transform: scale(2,2) === transform: scale(2)
+        - to flip: transform with negative
+        - rotate
+        - translate | translate3d
+        - skew
+        - backface-visibility: hidden ==> when the element is more than 180 rotated it will be hidden
+        - transform-style: preserve-3d
+
+- selectors:
+        - .class-one.class-two ==> element with these 2 classes
+        - * ==> all elements
+        - element.class-name ==> these elements with this class name
+        - blabla > blabla ==> direct child
+        - div + p ==> p قبله مباشرة div
+        - p ~ div ==> all the siblings next to p after it
+        - [Attribute]
+        - element [attribute]
+        - [Attribute = value]
+        - [Attribute~= value] ==> contains word
+        - [Attribute*= value] ==> contains a string
+        - [Attribute^= value] ==> starts with a string
+        - p:first-child ==> paragraph which is the first child of its parent
+        - p:last-child
+        - p:first-of-type ==> first paragraph in its parent
+        - p:only-child
+        - p:only-of-type
+        - :not(selector)
+        - p:nth-child(n) ===> n can be number, even, odd
+        - p:nth-last-child(n)
+        - :checked
+        - :required
+        - :disabled
+        - :empty

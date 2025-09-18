@@ -1,0 +1,109 @@
+/*variables-in-css*/
+:root{
+        --mainColor: blue;
+}
+
+/* grouping in CSS*/
+.one,
+.two,
+.three,
+.four{
+        color: var(--mainColor, black); /*black is fallback variable*/
+}
+
+.one{
+        color: rebeccapurple;
+}
+
+/*nesting*/
+/* any p inside any div ==> even if it's not a direct child*/
+div p{
+        color: yellow;
+}
+
+/*table styling*/
+table{
+        width: 100%;
+        border: 1px solid;
+}
+
+table td{
+        padding: 15px;
+        background-color: #eee;
+        border-spacing: 1px;
+}
+
+/*sudo classes*/
+/*links decoration*/
+a{
+        text-decoration: none; /*to remove the underline*/
+}
+
+a:hover{
+        color: red;
+}
+
+/*
+a:visited
+div: empty
+input: focus
+*/
+
+/*sudo elements*/
+.two::first-letter{
+
+}
+
+::selection{}
+
+/*variables*/
+/*define variabkes in the root element*/
+/*Case sensetive*/
+:root{
+        --mainColor: blue;
+}
+
+.two{
+        color: var(--mainColor);
+}
+
+.local{
+        --mainColor: red;
+}
+
+/*animation*/
+@keyframes change-color {
+        from{
+                color: red;
+        }
+        to{
+                color: pink;
+        }
+}
+
+@keyframes change-color-second {
+        0%{
+                color: red;
+        }
+        50%{
+                color: pink;
+        }
+        100%{
+                color: red;
+        }
+}
+
+div{
+        animation-name: change-color;
+        animation-duration: 6s;
+        animation-direction: alternate; /*alternate-reverse*/ /*defalut is normal*/
+        animation-timing-function: linear;
+        animation-iteration-count: infinite; /*1*/
+        
+}
+
+@media(min-width:100px)and (max-width:1000px){
+        div{
+                color: blue;
+        }
+}

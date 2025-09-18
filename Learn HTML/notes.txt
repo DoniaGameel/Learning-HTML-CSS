@@ -1,0 +1,53 @@
+Doctype: 
+- is not an HTML element
+- must be used in all pages
+- instruction to the browser to know my HTML version
+
+- browser ingnore spaces
+
+- ins tag: inserted text
+
+<a>: - title tag is the text appear whrn we hover the link
+
+assignment 3:
+- using images from placeholder
+
+- div is a container
+
+- figure: <img> <figcaption>
+
+audio:
+- source can be added in two ways: src attrute or source element inside the audio tag
+- source element is better because we can add more than one source element as alternate
+
+video attributes:
+- width
+- height
+- poster: take img path
+
+input:
+- self closing tag
+- inline
+
+form attributes:
+- action: file that will send the data to ==> file.php
+
+input attributes:
+- readonly: sent with the data
+- disabled: data isn't sent
+
+- multiple option in select tag to allow user to select more than one option
+
+- advantage of search input type is that it has clear button that clears the written text
+
+- url input type only accepts URLs
+
+- difference between datalist and select is that in datalist we can search
+
+- q: auotes
+- blockquote
+
+- bdi: bidirection isolation ==> isolate an element from the page if there is arabic and English content in the same page
+
+- pre: preformatted text ==> preserve the content of the html as it's written
+

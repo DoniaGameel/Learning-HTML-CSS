@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <div>
+        <h1> Book Store</h1>
+        <p>This is My Book Store</p>
+    </div>
+    <form>
+        <!-- name attrubute is the name of the field while sending the data -->
+        <label>UserName</label>
+        <input type = "text" required placeholder="UserName" name="user">
+        <label>Passsword</label>
+        <input type="password" name = "pass" minlength="10">
+        <label>email</label>
+        <input type="email" value="doniagameel@gmail.com" autofocus>
+        <input type="hidden" name = "data to be sent to the form">
+        <br/>
+        <label>Color</label>
+        <input type="color" name="Color">
+        <br/>
+        <br/>
+        <label>Range</label>
+        <input type="range" name="range" min="10" max="100" step="10" value="30">
+        <br/>
+        <label>Number</label>
+        <input type="number" name="number" min="10" max="100" step="10" value="30">
+        <hr/>
+
+        <!-- Radio  -->
+        <div>
+            <input id="win" type="radio" name="os" value="windows" checked/>
+            <label for="win">Windows</label>
+        </div>
+        <div>
+            <input type="radio" name="os" value="linux"/>
+            <label>Linux</label>
+        </div>
+        <div>
+            <input type="radio" name="os" value="mac"/>
+            <label>Mac</label>
+        </div>
+
+        <!-- Chechbox  -->
+        <div>
+            <input id="win1" type="checkbox" name="os" value="windows" checked/>
+            <label for="win1">Windows</label>
+        </div>
+        <div>
+            <input type="checkbox" name="os" value="linux"/>
+            <label>Linux</label>
+        </div>
+        <div>
+            <input type="checkbox" name="os" value="mac"/>
+            <label>Mac</label>
+        </div>
+        <br/>
+
+        <!-- Select -->
+        <label for="books">Choose Book</label>
+        <select id = "books" name="books" multiple>
+            <optgroup label="Romantic">
+                <option value="b1">Boook 1</option>
+                <option value="b2">Boook 2</option>
+                <option value="b3">Boook 3</option>
+            </optgroup>
+            <optgroup label="Policy">
+                <option value="b4">Boook 4</option>
+                <option value="b5">Boook 5</option>
+                <option value="b6">Boook 6</option>
+            </optgroup>
+            <optgroup label="Action">
+                <option value="b7">Boook 7</option>
+                <option value="b8">Boook 8</option>
+                <option value="b9">Boook 9</option>
+            </optgroup>
+        </select>
+        <hr/>
+
+        <!-- datalist -->
+        <label>Datalist</label>
+        <input list="programming" name="propg"/>
+        <datalist id="programming">
+            <option value="python"></option>
+            <option value="PHP"></option>
+            <option value="C#"></option>
+            <option value="C++"></option>
+            <option value="C"></option>
+        </datalist>
+        <!-- text area -->
+        <textarea name="Subject" cols="30" rows="10" placeholder="Test Text"></textarea>
+
+        <!-- file -->
+        <div>
+            <label>Upload</label>
+            <input type="file"/>
+        </div>
+
+        <!-- Search -->
+        <div>
+            <label>Search</label>
+            <input type="search"/>
+        </div>
+
+        <!-- URL -->
+        <div>
+            <label>URL</label>
+            <input type="url"/>
+        </div>
+
+        <!-- Date -->
+        <div>
+            <label>Date</label>
+            <input type="date"/>
+        </div>
+        <!-- Month -->
+        <div>
+            <label>Month</label>
+            <input type="month"/>
+        </div>
+        <!-- Time -->
+        <div>
+            <label>Time</label>
+            <input type="time"/>
+        </div>
+        <input type = "submit" value = "Save">
+        <br/>
+        <input type="reset" value = "Reset">
+        
+    </form>
+</body>
+</html>

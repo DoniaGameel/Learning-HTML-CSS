@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms assignment</title>
+</head>
+<body>
+    <form action="test.py" method="post">
+        <label>Username</label>
+        <br/>
+        <input type="text" required/>
+        <hr/>
+        <label>Password</label>
+        <br/>
+        <input type="password"/>
+        <hr/>
+        <label>Mobile</label>
+        <br/>
+        <input type="tel" pattern="\+201[0-9]{2}\s\([0-9]{3}\)\s[0-9]{3}"/>
+        <hr/>
+        <label>Email</label>
+        <br/>
+        <input type="email" required/>
+        <hr/>
+        <label>Subject</label>
+        <br/>
+        <input type="text"/>
+        <hr/>
+        <input type="submit" value = "Send Data"/>
+        <input type = "reset" value = "Empty Form"/>
+        <input type = "hidden" value = "2"/>
+    </form>
+</body>
+</html>
